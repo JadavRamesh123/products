@@ -8,7 +8,7 @@ const loginRoutes=require("./Routes/loginRoutes");
 let common=process.env;
 let port=common.port;
 let mongo_url=common.mongo_url;
-let secrete_key=common.secrete_key;
+let secrete_key=common.SECRET_KEY;
 
 const app=express();
 app.use(cors());

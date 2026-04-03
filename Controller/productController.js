@@ -27,8 +27,8 @@ exports.getproductDetails=async (req,res)=>{
 exports.updateProduct=async (req,res)=>{
    try{
      let {id}=req.params;
-    let {price,title}=req.body;
-    let data=await db.findByIdAndUpdate(id,{price,title},{new:true});
+    let {price,title,image}=req.body;
+    let data=await db.findByIdAndUpdate(id,{price,title,image},{new:true});
     res.status(200).json({message:"product updated successfully",data});
    }catch(err){
     res.status(400).json({message:err});
